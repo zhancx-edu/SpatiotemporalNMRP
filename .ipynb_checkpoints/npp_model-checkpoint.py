@@ -100,7 +100,7 @@ class NPP():
 
         ## the second and higher hidden layers
         for i in range(self.size_layer_chfn-1):
-            hidden_space = layers.Dense(1,activation='tanh',use_bias=False,kernel_initializer=abs_glorot_uniform,kernel_constraint=keras.constraints.NonNeg())(hidden_space) 
+            hidden_space = layers.Dense(self.size_nn,activation='tanh',use_bias=False,kernel_initializer=abs_glorot_uniform,kernel_constraint=keras.constraints.NonNeg())(hidden_space) 
 
         ## spatial hidden layer ##
 
